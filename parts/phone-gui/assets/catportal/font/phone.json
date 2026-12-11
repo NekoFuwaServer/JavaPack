@@ -1,0 +1,704 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": -1,
+        "": -2,
+        "": -4,
+        "": -8,
+        "": -16,
+        "": -32,
+        "": -64,
+        "": -128,
+        "": -256,
+        "": -512,
+        "": 1,
+        "": 2,
+        "": 4,
+        "": 8,
+        "": 16,
+        "": 32,
+        "": 64,
+        "": 128,
+        "": 256,
+        "": 512
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/phone.png",
+      "height": 138,
+      "ascent": 23,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_blue.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_blue.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_blue.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_teal.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_teal.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_teal.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_purple.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_purple.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_purple.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_slate.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_slate.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_slate.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_green.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_green.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_green.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_rose.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_rose.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_rose.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_yellow.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_yellow.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_yellow.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_dock.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_dock.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_dock.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_red.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_red.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_red.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_close.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_close.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_close.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_back.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_back.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_back.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_plus.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_plus.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_plus.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_star.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_star.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/tile_star.png",
+      "height": 18,
+      "ascent": -94,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/dot.png",
+      "height": 4,
+      "ascent": -83,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/dot_on.png",
+      "height": 4,
+      "ascent": -83,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/dot_red.png",
+      "height": 4,
+      "ascent": -83,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/arrow_l.png",
+      "height": 7,
+      "ascent": -81,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/arrow_r.png",
+      "height": 7,
+      "ascent": -81,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/badge.png",
+      "height": 8,
+      "ascent": -1,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/badge.png",
+      "height": 8,
+      "ascent": -37,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/badge.png",
+      "height": 8,
+      "ascent": -91,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/battery.png",
+      "height": 6,
+      "ascent": 6,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_normal.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_normal.png",
+      "height": 18,
+      "ascent": -22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_normal.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_normal.png",
+      "height": 18,
+      "ascent": -58,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_normal.png",
+      "height": 18,
+      "ascent": -76,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_info.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_info.png",
+      "height": 18,
+      "ascent": -22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_info.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_info.png",
+      "height": 18,
+      "ascent": -58,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_info.png",
+      "height": 18,
+      "ascent": -76,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_green.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_green.png",
+      "height": 18,
+      "ascent": -22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_green.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_green.png",
+      "height": 18,
+      "ascent": -58,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_green.png",
+      "height": 18,
+      "ascent": -76,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_red.png",
+      "height": 18,
+      "ascent": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_red.png",
+      "height": 18,
+      "ascent": -22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_red.png",
+      "height": 18,
+      "ascent": -40,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_red.png",
+      "height": 18,
+      "ascent": -58,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/list_red.png",
+      "height": 18,
+      "ascent": -76,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/arrow_r.png",
+      "height": 7,
+      "ascent": -9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/arrow_r.png",
+      "height": 7,
+      "ascent": -27,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/arrow_r.png",
+      "height": 7,
+      "ascent": -45,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/arrow_r.png",
+      "height": 7,
+      "ascent": -63,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/arrow_r.png",
+      "height": 7,
+      "ascent": -99,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "catportal:gui/arrow_l.png",
+      "height": 7,
+      "ascent": -99,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

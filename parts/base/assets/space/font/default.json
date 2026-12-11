@@ -1,0 +1,20 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "space:font/splitter.png",
+            "ascent": -9999,
+            "height": -2,
+            "chars": [
+                "󀀀"
+            ]
+        },
+        {
+            "type": "space",
+            "advances": {
+                "󏾸": -72,
+                "󏿐": -48
+            }
+        }
+    ]
+}

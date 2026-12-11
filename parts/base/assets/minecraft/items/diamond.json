@@ -1,0 +1,22 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "item/diamond"
+    },
+    "entries": [
+      {"threshold": 5680101,"model": {"type": "model", "model": "vegasgui/chips/chip_1"}},
+      {"threshold": 5680102,"model": {"type": "model", "model": "vegasgui/chips/chip_2"}},
+      {"threshold": 5680103,"model": {"type": "model", "model": "vegasgui/chips/chip_3"}},
+      {"threshold": 5680104,"model": {"type": "model", "model": "vegasgui/chips/chip_4"}},
+      {"threshold": 5680105,"model": {"type": "model", "model": "vegasgui/chips/chip_5"}},
+      {"threshold": 5680106,"model": {"type": "model", "model": "vegasgui/chips/chip_6"}},
+      {"threshold": 5680107,"model": {"type": "model", "model": "vegasgui/chips/chip_7"}},
+      {"threshold": 5680108,"model": {"type": "model", "model": "vegasgui/chips/chip_8"}},
+      {"threshold": 5680109,"model": {"type": "model", "model": "vegasgui/chips/chip_9"}},
+      {"threshold": 5680110,"model": {"type": "model", "model": "vegasgui/chips/chip_10"}}
+    ]
+  }
+}

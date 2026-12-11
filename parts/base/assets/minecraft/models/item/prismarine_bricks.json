@@ -1,0 +1,118 @@
+{
+"parent": "minecraft:block/cube_all",
+ "textures": {
+   "all": "minecraft:block/prismarine_bricks"
+ },
+
+"overrides": [
+{"predicate": {"custom_model_data":160101}, "model": "minecraft:lounge_interior/blocks/billiard/billiard_1"},
+{"predicate": {"custom_model_data":160102}, "model": "minecraft:lounge_interior/blocks/billiard/billiard_2"},
+{"predicate": {"custom_model_data":160103}, "model": "minecraft:lounge_interior/blocks/billiard/billiard_3"},
+{"predicate": {"custom_model_data":160104}, "model": "minecraft:lounge_interior/blocks/billiard/billiard_4"},
+{"predicate": {"custom_model_data":160105}, "model": "minecraft:lounge_interior/blocks/billiard/billiard_5"},
+
+{"predicate": {"custom_model_data":160201}, "model": "minecraft:lounge_interior/blocks/billiard/cue_stand_1"},
+{"predicate": {"custom_model_data":160202}, "model": "minecraft:lounge_interior/blocks/billiard/cue_stand_2"},
+
+{"predicate": {"custom_model_data":160301}, "model": "minecraft:lounge_interior/blocks/billiard/billiard_lamp_1"},
+{"predicate": {"custom_model_data":160302}, "model": "minecraft:lounge_interior/blocks/billiard/billiard_lamp_2"},
+{"predicate": {"custom_model_data":160303}, "model": "minecraft:lounge_interior/blocks/billiard/billiard_lamp_3"},
+
+{"predicate": {"custom_model_data":160401}, "model": "minecraft:lounge_interior/blocks/cashier_machines/cashier_machine_1"},
+{"predicate": {"custom_model_data":160402}, "model": "minecraft:lounge_interior/blocks/cashier_machines/cashier_machine_2"},
+{"predicate": {"custom_model_data":160403}, "model": "minecraft:lounge_interior/blocks/cashier_machines/cashier_machine_3"},
+
+{"predicate": {"custom_model_data":160501}, "model": "minecraft:lounge_interior/blocks/cards/cards_1"},
+{"predicate": {"custom_model_data":160502}, "model": "minecraft:lounge_interior/blocks/cards/cards_2"},
+{"predicate": {"custom_model_data":160503}, "model": "minecraft:lounge_interior/blocks/cards/cards_3"},
+{"predicate": {"custom_model_data":160504}, "model": "minecraft:lounge_interior/blocks/cards/cards_4"},
+{"predicate": {"custom_model_data":160505}, "model": "minecraft:lounge_interior/blocks/cards/cards_5"},
+{"predicate": {"custom_model_data":160506}, "model": "minecraft:lounge_interior/blocks/cards/cards_6"},
+{"predicate": {"custom_model_data":160507}, "model": "minecraft:lounge_interior/blocks/cards/cards_7"},
+{"predicate": {"custom_model_data":160508}, "model": "minecraft:lounge_interior/blocks/cards/cards_8"},
+
+{"predicate": {"custom_model_data":160601}, "model": "minecraft:lounge_interior/blocks/chips/chips_1"},
+{"predicate": {"custom_model_data":160602}, "model": "minecraft:lounge_interior/blocks/chips/chips_2"},
+{"predicate": {"custom_model_data":160603}, "model": "minecraft:lounge_interior/blocks/chips/chips_3"},
+{"predicate": {"custom_model_data":160604}, "model": "minecraft:lounge_interior/blocks/chips/chips_4"},
+{"predicate": {"custom_model_data":160605}, "model": "minecraft:lounge_interior/blocks/chips/chips_5"},
+
+{"predicate": {"custom_model_data":160701}, "model": "minecraft:lounge_interior/blocks/dice/dice_1"},
+{"predicate": {"custom_model_data":160702}, "model": "minecraft:lounge_interior/blocks/dice/dice_2"},
+{"predicate": {"custom_model_data":160703}, "model": "minecraft:lounge_interior/blocks/dice/dice_3"},
+
+{"predicate": {"custom_model_data":160801}, "model": "minecraft:lounge_interior/blocks/money/money_1"},
+{"predicate": {"custom_model_data":160802}, "model": "minecraft:lounge_interior/blocks/money/money_2"},
+{"predicate": {"custom_model_data":160803}, "model": "minecraft:lounge_interior/blocks/money/money_3"},
+{"predicate": {"custom_model_data":160804}, "model": "minecraft:lounge_interior/blocks/money/money_4"},
+
+{"predicate": {"custom_model_data":160901}, "model": "minecraft:lounge_interior/blocks/suitcases/suitcase_1"},
+{"predicate": {"custom_model_data":160902}, "model": "minecraft:lounge_interior/blocks/suitcases/suitcase_2"},
+{"predicate": {"custom_model_data":160903}, "model": "minecraft:lounge_interior/blocks/suitcases/suitcase_3"},
+
+{"predicate": {"custom_model_data":161001}, "model": "minecraft:lounge_interior/blocks/signs/closed_sign_1"},
+{"predicate": {"custom_model_data":161002}, "model": "minecraft:lounge_interior/blocks/signs/closed_sign_2"},
+{"predicate": {"custom_model_data":161003}, "model": "minecraft:lounge_interior/blocks/signs/closed_sign_3"},
+
+{"predicate": {"custom_model_data":161101}, "model": "minecraft:lounge_interior/blocks/signs/opened_sign_1"},
+{"predicate": {"custom_model_data":161102}, "model": "minecraft:lounge_interior/blocks/signs/opened_sign_2"},
+{"predicate": {"custom_model_data":161103}, "model": "minecraft:lounge_interior/blocks/signs/opened_sign_3"},
+
+{"predicate": {"custom_model_data":161201}, "model": "minecraft:lounge_interior/blocks/trash_cans/trash_can_1"},
+{"predicate": {"custom_model_data":161202}, "model": "minecraft:lounge_interior/blocks/trash_cans/trash_can_2"},
+
+{"predicate": {"custom_model_data":161301}, "model": "minecraft:lounge_interior/blocks/fences/fence_1"},
+{"predicate": {"custom_model_data":161302}, "model": "minecraft:lounge_interior/blocks/fences/fence_2"},
+{"predicate": {"custom_model_data":161303}, "model": "minecraft:lounge_interior/blocks/fences/fence_rope"},
+
+{"predicate": {"custom_model_data":161401}, "model": "minecraft:lounge_interior/blocks/chairs/chair_brown_1"},
+{"predicate": {"custom_model_data":161402}, "model": "minecraft:lounge_interior/blocks/chairs/chair_brown_2"},
+{"predicate": {"custom_model_data":161403}, "model": "minecraft:lounge_interior/blocks/chairs/chair_brown_3"},
+{"predicate": {"custom_model_data":161404}, "model": "minecraft:lounge_interior/blocks/chairs/chair_brown_4"},
+{"predicate": {"custom_model_data":161405}, "model": "minecraft:lounge_interior/blocks/chairs/chair_brown_5"},
+
+{"predicate": {"custom_model_data":161501}, "model": "minecraft:lounge_interior/blocks/chairs/chair_red_1"},
+{"predicate": {"custom_model_data":161502}, "model": "minecraft:lounge_interior/blocks/chairs/chair_red_2"},
+{"predicate": {"custom_model_data":161503}, "model": "minecraft:lounge_interior/blocks/chairs/chair_red_3"},
+{"predicate": {"custom_model_data":161504}, "model": "minecraft:lounge_interior/blocks/chairs/chair_red_4"},
+{"predicate": {"custom_model_data":161505}, "model": "minecraft:lounge_interior/blocks/chairs/chair_red_5"},
+
+{"predicate": {"custom_model_data":161601}, "model": "minecraft:lounge_interior/blocks/sofas/sofa_brown_1"},
+{"predicate": {"custom_model_data":161602}, "model": "minecraft:lounge_interior/blocks/sofas/sofa_brown_2"},
+{"predicate": {"custom_model_data":161603}, "model": "minecraft:lounge_interior/blocks/sofas/sofa_brown_3"},
+
+{"predicate": {"custom_model_data":161701}, "model": "minecraft:lounge_interior/blocks/sofas/sofa_red_1"},
+{"predicate": {"custom_model_data":161702}, "model": "minecraft:lounge_interior/blocks/sofas/sofa_red_2"},
+{"predicate": {"custom_model_data":161703}, "model": "minecraft:lounge_interior/blocks/sofas/sofa_red_3"},
+
+{"predicate": {"custom_model_data":161801}, "model": "minecraft:lounge_interior/blocks/tables/table_1"},
+{"predicate": {"custom_model_data":161802}, "model": "minecraft:lounge_interior/blocks/tables/table_2"},
+{"predicate": {"custom_model_data":161803}, "model": "minecraft:lounge_interior/blocks/tables/table_3"},
+{"predicate": {"custom_model_data":161804}, "model": "minecraft:lounge_interior/blocks/tables/table_4"},
+
+{"predicate": {"custom_model_data":161901}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_hearts_off"},
+{"predicate": {"custom_model_data":161902}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_hearts_on"},
+{"predicate": {"custom_model_data":161903}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_hearts_animated"},
+
+{"predicate": {"custom_model_data":162001}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_diamonds_off"},
+{"predicate": {"custom_model_data":162002}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_diamonds_on"},
+{"predicate": {"custom_model_data":162003}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_diamonds_animated"},
+
+{"predicate": {"custom_model_data":162101}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_clubs_off"},
+{"predicate": {"custom_model_data":162102}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_clubs_on"},
+{"predicate": {"custom_model_data":162103}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_clubs_animated"},
+
+{"predicate": {"custom_model_data":162201}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_spades_off"},
+{"predicate": {"custom_model_data":162202}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_spades_on"},
+{"predicate": {"custom_model_data":162203}, "model": "minecraft:lounge_interior/blocks/neon_lamps/neon_lamp_spades_animated"},
+
+{"predicate": {"custom_model_data":162301}, "model": "minecraft:lounge_interior/blocks/lamps/chandelier"},
+
+{"predicate": {"custom_model_data":162401}, "model": "minecraft:lounge_interior/blocks/seats/seat_red"},
+{"predicate": {"custom_model_data":162402}, "model": "minecraft:lounge_interior/blocks/seats/seat_green"},
+{"predicate": {"custom_model_data":162403}, "model": "minecraft:lounge_interior/blocks/seats/seat_yellow"},
+{"predicate": {"custom_model_data":162404}, "model": "minecraft:lounge_interior/blocks/seats/seat_blue"},
+{"predicate": {"custom_model_data":162405}, "model": "minecraft:lounge_interior/blocks/seats/seat_black"}
+
+]
+}

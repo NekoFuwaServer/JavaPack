@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "type": "directory",
+      "source": "vegasgui",
+      "prefix": "vegasgui/"
+    },
+    {
+      "type": "directory",
+      "source": "vegastables",
+      "prefix": "vegastables/"
+    },
+    {
+      "type": "directory",
+      "source": "lounge_interior",
+      "prefix": "lounge_interior/"
+    }
+  ]
+}

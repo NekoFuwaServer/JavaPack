@@ -1,0 +1,86 @@
+name: Build Resource Pack
+
+# push（どのブランチでも）… パックを作って Actions の Artifacts に置く（リリースはしない）
+# タグ v1.2.3 を push      … pack.json の version と合っているか確かめて Release を作る
+#   タグは注釈付き（git tag -a --cleanup=verbatim）。メッセージがそのまま Release の説明になる
+on:
+  push:
+    branches: [ '**', '!build-log' ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: ソース取得
+        uses: actions/checkout@v5
+
+      - name: Python セットアップ
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: パックを作る
+        id: pack
+        run: python build.py 2>&1 | tee "$RUNNER_TEMP/build.log"; exit ${PIPESTATUS[0]}
+
+      - name: タグと pack.json のバージョンが合っているか
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          if [ "$TAG" != "${{ steps.pack.outputs.version }}" ]; then
+            echo "::error::タグ v$TAG と pack.json の version ${{ steps.pack.outputs.version }} が違います" | tee "$RUNNER_TEMP/build.log"
+            exit 1
+          fi
+
+      - name: zip をアップロード（Actions の Artifacts からDL可）
+        uses: actions/upload-artifact@v5
+        with:
+          name: ${{ steps.pack.outputs.name }}-${{ steps.pack.outputs.version }}
+          path: ${{ steps.pack.outputs.file }}
+          if-no-files-found: error
+
+      - name: Release を作る（タグのとき）
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
+          if [ "$(git cat-file -t "$GITHUB_REF_NAME")" = "tag" ]; then
+            git for-each-ref "refs/tags/$GITHUB_REF_NAME" --format='%(contents:body)' > "$RUNNER_TEMP/notes.md"
+            TITLE=$(git for-each-ref "refs/tags/$GITHUB_REF_NAME" --format='%(contents:subject)')
+          else
+            git log -1 --format=%b > "$RUNNER_TEMP/notes.md"
+            TITLE="${{ steps.pack.outputs.name }} ${{ steps.pack.outputs.version }}"
+          fi
+          cp "${{ steps.pack.outputs.file }}" "$RUNNER_TEMP/${{ steps.pack.outputs.name }}.zip"
+          {
+            echo
+            echo "### 入れ方"
+            echo "- \`${{ steps.pack.outputs.name }}.zip\` を web の /var/www/html/pack/ に置く"
+            echo "- server.properties の \`resource-pack-sha1=${{ steps.pack.outputs.sha1 }}\`"
+          } >> "$RUNNER_TEMP/notes.md"
+          gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/${{ steps.pack.outputs.name }}.zip" \
+            --title "${TITLE:-${{ steps.pack.outputs.name }} ${{ steps.pack.outputs.version }}}" \
+            --notes-file "$RUNNER_TEMP/notes.md" --target "${{ github.sha }}"
+
+      - name: 失敗時はログを build-log ブランチに保存
+        if: failure()
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          LOG="$RUNNER_TEMP/build.log"
+          [ -f "$LOG" ] || echo "ログファイルがありません（ビルド前のステップで失敗）" > "$LOG"
+          mkdir -p "$RUNNER_TEMP/logrepo" && cd "$RUNNER_TEMP/logrepo"
+          git init -q -b build-log
+          cp "$LOG" build.log
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add build.log
+          git commit -q -m "build log for ${{ github.sha }}"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" HEAD:build-log

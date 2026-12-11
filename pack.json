@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "name": "NekoFuwaPack",
+  "description": "猫ふわサーバー | CatPortal・Clank・Vegas・Lounge・スマホ画面",
+  "parts": ["base", "phone-gui"]
+}
