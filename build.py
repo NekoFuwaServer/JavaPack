@@ -18,6 +18,8 @@ def collect():
     files = {name: os.path.join(ROOT, name) for name in ROOT_FILES}
     for dirpath, _, names in os.walk(os.path.join(ROOT, "assets")):
         for name in names:
+            if name == ".gitkeep":
+                continue
             full = os.path.join(dirpath, name)
             files[os.path.relpath(full, ROOT).replace(os.sep, "/")] = full
     return files
