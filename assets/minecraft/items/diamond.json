@@ -8,6 +8,8 @@
       "model": "item/diamond"
     },
     "entries": [
+      {"threshold": 1,"model": {"type": "model", "model": "custom:item/diamond/vote_coin"}},
+      
       {"threshold": 5680101,"model": {"type": "model", "model": "vegas:vegasgui/chips/chip_1"}},
       {"threshold": 5680102,"model": {"type": "model", "model": "vegas:vegasgui/chips/chip_2"}},
       {"threshold": 5680103,"model": {"type": "model", "model": "vegas:vegasgui/chips/chip_3"}},
