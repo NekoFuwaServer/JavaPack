@@ -18,10 +18,19 @@
 | `assets/catportal` | スマホのアイテムと、Java版のスマホ画面 | CatPortal 3.7.1〜 `java-gui.pack.server-pack: true` |
 | `assets/game` | 対戦のアイコンと画面。Games の `resource-pack/make_pack.py` で作ったもの | Games 2.1.0〜 `resource-pack.server-pack: true` |
 
+> ## オリジナルのテクスチャを追加する場合
+`assets/custom`に追加をお願いします。なお、cmdの定義はminecraft内部で行っていますので、そこから参照先を`custom`にしてもらう形で、custom内にjsonとpngを実装してください。`custom`以外は外部プラグインのテクスチャになっているため、基本変更しないようにお願いします。
+なお、pushの際はやる前に必ず検証を行ってください。
+ターミナルで`py build.py`（pythonPCに入れてね）でテスト用のリソパができます。
+それをテスト鯖の`server.propertys`に反映させて、正常に動くか確認してください。
+正常に動いた場合のみ、pushをお願いします。
+（※catportalは`server.property`でのテクスチャ反映の未検知しているため、ここに反映していないとどう頑張ってもスマホ画面は出ないです。なので`py build.py`してサバプロパティの反映が必要）
+
 ## 作る
 
 ```
-python build.py  # target/NekoFuwaPack-<version>.zip と SHA-1
+python build.py         # target/NekoFuwaPack-<version>.zip と SHA-1
+python build.py --test  # テスト用。testbuild/NekoFuwaPack-test.zip
 ```
 
 ## 出す
