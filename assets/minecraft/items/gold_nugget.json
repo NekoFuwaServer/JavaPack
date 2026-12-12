@@ -1,47 +1,48 @@
 {
-    "model": {
-        "type": "range_dispatch",
-        "property": "custom_model_data",
-        "fallback": {
-            "type": "model",
-            "model": "minecraft:item/gold_nugget"
-        },
-        "entries": [
-            {
-                "threshold": 509,
-                "model": {
-                    "type": "model",
-                    "model": "item/advancedenchantments/air"
-                }
-            },
-            {
-                "threshold": 510,
-                "model": {
-                    "type": "model",
-                    "model": "item/advancedenchantments/confirm"
-                }
-            },
-            {
-                "threshold": 511,
-                "model": {
-                    "type": "model",
-                    "model": "item/advancedenchantments/unconfirm"
-                }
-            },
-            {
-                "threshold": 512,
-                "model": {
-                    "type": "model",
-                    "model": "item/advancedenchantments/confirm2"
-                }
-            },
-            {
-                "threshold": 513,
-                "model": {
-                    "type": "model",
-                    "model": "item/advancedenchantments/unconfirm2"
-                }
-            }
-        ]
-    }
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "model",
+      "model": "minecraft:item/gold_nugget"
+    },
+    "entries": [
+      {
+        "threshold": 509,
+        "model": {
+          "type": "model",
+          "model": "item/advancedenchantments/air"
+        }
+      },
+      {
+        "threshold": 510,
+        "model": {
+          "type": "model",
+          "model": "item/advancedenchantments/confirm"
+        }
+      },
+      {
+        "threshold": 511,
+        "model": {
+          "type": "model",
+          "model": "item/advancedenchantments/unconfirm"
+        }
+      },
+      {
+        "threshold": 512,
+        "model": {
+          "type": "model",
+          "model": "item/advancedenchantments/confirm2"
+        }
+      },
+      {
+        "threshold": 513,
+        "model": {
+          "type": "model",
+          "model": "item/advancedenchantments/unconfirm2"
+        }
+      }
+    ]
+  }
 }

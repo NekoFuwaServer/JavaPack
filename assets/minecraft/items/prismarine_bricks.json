@@ -4,7 +4,7 @@
     "property": "custom_model_data",
     "fallback": {
       "type": "model",
-      "model": "item/prismarine_bricks"
+      "model": "minecraft:block/prismarine_bricks"
     },
     "entries": [
       {"threshold": 160101,"model": {"type": "model", "model": "vegas:lounge_interior/blocks/billiard/billiard_1"}},

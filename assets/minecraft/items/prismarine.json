@@ -4,7 +4,7 @@
     "property": "custom_model_data",
     "fallback": {
       "type": "model",
-      "model": "item/prismarine"
+      "model": "minecraft:block/prismarine"
     },
     "entries": [
       {"threshold": 66601,"model": {"type": "model", "model": "vegas:vegastables/blocks/roulette"}},
