@@ -11,6 +11,7 @@
 | `base` | 旧 CatPortalPack（スマホのアイテム、Clank、Vegas、Lounge）。pack.mcmeta と pack.png はここのもの | CatPortal・Clank・Vegas |
 | `phone-gui` | 旧 CatPortalGUI（Java版のスマホ画面） | CatPortal 3.7.1〜 `java-gui.pack.server-pack: true` |
 | `game` | 旧 GameUI（対戦のアイコンと画面）。Games の `resource-pack/make_pack.py` で作ったもの | Games 2.1.0〜 `resource-pack.server-pack: true` |
+※baseにオリジナルitemのテクスチャを入れています。
 
 どの part を入れるかは `pack.json` の `parts` で決める。Games を本番に出すときに `game` を足す。
 

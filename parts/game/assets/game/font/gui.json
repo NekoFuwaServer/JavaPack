@@ -1,1 +1,54 @@
-{"providers": [{"type": "space", "advances": {"\ue000": -8, "\ue001": -169}}, {"type": "bitmap", "file": "game:gui/main.png", "height": 76, "ascent": 13, "chars": ["\ue010"]}, {"type": "bitmap", "file": "game:gui/players.png", "height": 130, "ascent": 13, "chars": ["\ue011"]}, {"type": "bitmap", "file": "game:gui/kits.png", "height": 94, "ascent": 13, "chars": ["\ue012"]}, {"type": "bitmap", "file": "game:gui/queue.png", "height": 94, "ascent": 13, "chars": ["\ue013"]}, {"type": "bitmap", "file": "game:gui/watch.png", "height": 130, "ascent": 13, "chars": ["\ue014"]}, {"type": "bitmap", "file": "game:gui/incoming.png", "height": 76, "ascent": 13, "chars": ["\ue015"]}, {"type": "bitmap", "file": "game:gui/ranking.png", "height": 130, "ascent": 13, "chars": ["\ue016"]}]}
+{
+  "providers": [
+    { "type": "space", "advances": { "\ue000": -8, "\ue001": -169 } },
+    {
+      "type": "bitmap",
+      "file": "game:gui/main.png",
+      "height": 76,
+      "ascent": 13,
+      "chars": ["\ue010"]
+    },
+    {
+      "type": "bitmap",
+      "file": "game:gui/players.png",
+      "height": 130,
+      "ascent": 13,
+      "chars": ["\ue011"]
+    },
+    {
+      "type": "bitmap",
+      "file": "game:gui/kits.png",
+      "height": 94,
+      "ascent": 13,
+      "chars": ["\ue012"]
+    },
+    {
+      "type": "bitmap",
+      "file": "game:gui/queue.png",
+      "height": 94,
+      "ascent": 13,
+      "chars": ["\ue013"]
+    },
+    {
+      "type": "bitmap",
+      "file": "game:gui/watch.png",
+      "height": 130,
+      "ascent": 13,
+      "chars": ["\ue014"]
+    },
+    {
+      "type": "bitmap",
+      "file": "game:gui/incoming.png",
+      "height": 76,
+      "ascent": 13,
+      "chars": ["\ue015"]
+    },
+    {
+      "type": "bitmap",
+      "file": "game:gui/ranking.png",
+      "height": 130,
+      "ascent": 13,
+      "chars": ["\ue016"]
+    }
+  ]
+}
