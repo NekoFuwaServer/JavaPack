@@ -35,8 +35,7 @@ python build.py --test  # テスト用。testbuild/NekoFuwaPack-test.zip
 
 ## 出す
 
-1. `pack.json` の version を上げて push
-2. 注釈付きタグ（`git tag -a --cleanup=verbatim v1.2.3 -m "JavaPack 1.2.3" -m "### 変わったこと ..."`）を push すると Release ができる
-3. Release の `NekoFuwaPack.zip` を web の `/var/www/html/pack/` に置き、server.properties の `resource-pack-sha1` を Release に書いてある値にする（鯖を止めているときに）
+1. `pack.mcmeta` の description にある `v1.2.3` を上げて、main に push する。まだリリースしていないバージョンなら、タグと Release が自動でできる（説明は前のリリースからのコミットの一覧）
+2. Release の `NekoFuwaPack.zip` を web の `/var/www/html/pack/` に置き、server.properties の `resource-pack-sha1` を Release に書いてある値にする（鯖を止めているときに）
 
 変更履歴は CHANGELOG.md。

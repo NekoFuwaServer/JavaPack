@@ -4,7 +4,7 @@
   python build.py --test     → 検証して testbuild/<name>-test.zip
 
 - 検証で問題が見つかったら、一覧を出して zip を作らずに止まる
-- pack.mcmeta の説明は pack.json の description にする
+- バージョンは pack.mcmeta の description にある v1.2.3 の形の部分から読む
 - 中身が同じなら毎回同じ zip になる（日付を固定、名前順）
 """
 import hashlib
@@ -15,6 +15,8 @@ import sys
 import zipfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+NAME = "NekoFuwaPack"
+VERSION = re.compile(r"(?<![\w.])v(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?![\w.])")
 ROOT_FILES = ("pack.mcmeta", "pack.png", "LICENSE-DotGothic16.txt")
 VALID_PATH = re.compile(r"[a-z0-9_./-]+")
 
@@ -30,8 +32,27 @@ def collect():
     return files
 
 
-def load_conf():
-    return json.load(open(os.path.join(ROOT, "pack.json"), encoding="utf-8"))
+def texts(node):
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, list):
+        for item in node:
+            yield from texts(item)
+    elif isinstance(node, dict):
+        for value in node.values():
+            yield from texts(value)
+
+
+def read_version():
+    try:
+        with open(os.path.join(ROOT, "pack.mcmeta"), encoding="utf-8-sig") as f:
+            description = json.load(f)["pack"]["description"]
+    except (OSError, ValueError, KeyError, TypeError) as e:
+        sys.exit(f"pack.mcmeta の pack.description を読めません（{e}）")
+    found = {".".join(m.groups()) for text in texts(description) for m in VERSION.finditer(text)}
+    if len(found) != 1:
+        sys.exit(f"pack.mcmeta の description に v1.2.3 の形のバージョンを 1 つだけ書いてください（見つかったもの: {', '.join(sorted(found)) or 'なし'}）")
+    return found.pop()
 
 
 def references(node):
@@ -100,15 +121,11 @@ def validate(files):
     return errors
 
 
-def make_zip(conf, files, out):
+def make_zip(files, out):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for rel in sorted(files, key=lambda r: (r != "pack.mcmeta", r)):
             data = open(files[rel], "rb").read()
-            if rel == "pack.mcmeta":
-                meta = json.loads(data.decode("utf-8-sig"))
-                meta["pack"]["description"] = conf["description"]
-                data = json.dumps(meta, ensure_ascii=False, indent=2).encode("utf-8")
             info = zipfile.ZipInfo(rel, date_time=(2026, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(info, data)
@@ -122,22 +139,22 @@ def main():
     test = sys.argv[1:] == ["--test"]
     if sys.argv[1:] and not test:
         sys.exit("使い方: python build.py [--test]")
-    conf = load_conf()
+    version = read_version()
     files = collect()
     errors = validate(files)
     if errors:
         print("\n".join(errors))
         sys.exit(f"検証: {len(errors)} 件の問題があるため、zip を作りませんでした")
-    print("検証: 問題なし")
+    print(f"検証: 問題なし（v{version}）")
     if test:
-        make_zip(conf, files, os.path.join(ROOT, "testbuild", f"{conf['name']}-test.zip"))
+        make_zip(files, os.path.join(ROOT, "testbuild", f"{NAME}-test.zip"))
         return
-    out = os.path.join(ROOT, "target", f"{conf['name']}-{conf['version']}.zip")
-    sha1 = make_zip(conf, files, out)
+    out = os.path.join(ROOT, "target", f"{NAME}-{version}.zip")
+    sha1 = make_zip(files, out)
     gh = os.environ.get("GITHUB_OUTPUT")
     if gh:
         with open(gh, "a", encoding="utf-8") as g:
-            g.write(f"file={os.path.relpath(out, ROOT)}\nsha1={sha1}\nversion={conf['version']}\nname={conf['name']}\n")
+            g.write(f"file={os.path.relpath(out, ROOT).replace(os.sep, '/')}\nsha1={sha1}\nversion={version}\nname={NAME}\n")
 
 
 if __name__ == "__main__":

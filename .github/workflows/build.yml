@@ -1,16 +1,18 @@
 name: Build Resource Pack
 
-# push（どのブランチでも）… パックを作って Actions の Artifacts に置く（リリースはしない）
-# タグ v1.2.3 を push      … pack.json の version と合っているか確かめて Release を作る
-#   タグは注釈付き（git tag -a --cleanup=verbatim）。メッセージがそのまま Release の説明になる
+# push（どのブランチでも）… パックを作って Actions の Artifacts に置く
+# main への push            … pack.mcmeta の v1.2.3 がまだリリースされていなければ、タグ v1.2.3 と Release を作る
 on:
   push:
     branches: [ '**', '!build-log' ]
-    tags: [ 'v*' ]
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -19,6 +21,8 @@ jobs:
     steps:
       - name: ソース取得
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - name: Python セットアップ
         uses: actions/setup-python@v5
@@ -29,14 +33,22 @@ jobs:
         id: pack
         run: python build.py 2>&1 | tee "$RUNNER_TEMP/build.log"; exit ${PIPESTATUS[0]}
 
-      - name: タグと pack.json のバージョンが合っているか
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: 新しいバージョンか確かめる
+        id: release
+        if: github.ref == 'refs/heads/main'
         run: |
-          TAG="${GITHUB_REF_NAME#v}"
-          if [ "$TAG" != "${{ steps.pack.outputs.version }}" ]; then
-            echo "::error::タグ v$TAG と pack.json の version ${{ steps.pack.outputs.version }} が違います" | tee "$RUNNER_TEMP/build.log"
+          TAG="v${{ steps.pack.outputs.version }}"
+          if git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then
+            echo "$TAG はリリース済みなので、Release は作りません"
+            exit 0
+          fi
+          LATEST=$(git tag -l 'v*' --sort=-v:refname | head -n 1)
+          if [ -n "$LATEST" ] && [ "$(printf '%s\n' "$LATEST" "$TAG" | sort -V | tail -n 1)" != "$TAG" ]; then
+            echo "::error::pack.mcmeta の $TAG が、リリース済みの $LATEST より小さいです" | tee -a "$RUNNER_TEMP/build.log"
             exit 1
           fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "previous=$LATEST" >> "$GITHUB_OUTPUT"
 
       - name: zip をアップロード（Actions の Artifacts からDL可）
         uses: actions/upload-artifact@v5
@@ -45,28 +57,24 @@ jobs:
           path: ${{ steps.pack.outputs.file }}
           if-no-files-found: error
 
-      - name: Release を作る（タグのとき）
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: タグと Release を作る（新しいバージョンのとき）
+        if: steps.release.outputs.tag != ''
         env:
           GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag }}
+          PREVIOUS: ${{ steps.release.outputs.previous }}
         run: |
-          git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
-          if [ "$(git cat-file -t "$GITHUB_REF_NAME")" = "tag" ]; then
-            git for-each-ref "refs/tags/$GITHUB_REF_NAME" --format='%(contents:body)' > "$RUNNER_TEMP/notes.md"
-            TITLE=$(git for-each-ref "refs/tags/$GITHUB_REF_NAME" --format='%(contents:subject)')
-          else
-            git log -1 --format=%b > "$RUNNER_TEMP/notes.md"
-            TITLE="${{ steps.pack.outputs.name }} ${{ steps.pack.outputs.version }}"
-          fi
           cp "${{ steps.pack.outputs.file }}" "$RUNNER_TEMP/${{ steps.pack.outputs.name }}.zip"
           {
+            echo "### 変わったこと"
+            git log --no-merges --format='- %s' ${PREVIOUS:+"$PREVIOUS.."}HEAD
             echo
             echo "### 入れ方"
             echo "- \`${{ steps.pack.outputs.name }}.zip\` を web の /var/www/html/pack/ に置く"
             echo "- server.properties の \`resource-pack-sha1=${{ steps.pack.outputs.sha1 }}\`"
-          } >> "$RUNNER_TEMP/notes.md"
-          gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/${{ steps.pack.outputs.name }}.zip" \
-            --title "${TITLE:-${{ steps.pack.outputs.name }} ${{ steps.pack.outputs.version }}}" \
+          } > "$RUNNER_TEMP/notes.md"
+          gh release create "$TAG" "$RUNNER_TEMP/${{ steps.pack.outputs.name }}.zip" \
+            --title "${{ steps.pack.outputs.name }} $TAG" \
             --notes-file "$RUNNER_TEMP/notes.md" --target "${{ github.sha }}"
 
       - name: 失敗時はログを build-log ブランチに保存
