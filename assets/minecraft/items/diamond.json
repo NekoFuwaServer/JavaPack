@@ -9,6 +9,9 @@
     },
     "entries": [
       {"threshold": 1,"model": {"type": "model", "model": "custom:item/diamond/vote_coin"}},
+      {"threshold": 2,"model": {"type": "model", "model": "custom:item/diamond/kotsubu"}},
+      {"threshold": 3,"model": {"type": "model", "model": "custom:item/diamond/tyutsubu"}},
+      {"threshold": 4,"model": {"type": "model", "model": "custom:item/diamond/ootsubu"}},
       
       {"threshold": 5680101,"model": {"type": "model", "model": "vegas:vegasgui/chips/chip_1"}},
       {"threshold": 5680102,"model": {"type": "model", "model": "vegas:vegasgui/chips/chip_2"}},
