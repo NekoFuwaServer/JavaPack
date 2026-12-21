@@ -1,5 +1,9 @@
 # 変更履歴
 
+## 1.4.0
+
+- ログインボーナスのチェスト背景、受取済みと空欄のアイコンを共通パックに追加しました。LoginBonus の `java-pack.mode` を `merged` にすると共通パックだけで表示できます。
+
 ## 1.0.0
 
 - CatPortalPack（base）と CatPortalGUI（phone-gui）を 1 つのパックにまとめた。参加時の読み込みが 1 回になる
