@@ -1,6 +1,6 @@
 {
  "parent": "minecraft:item/generated",
  "textures": {
-  "layer0": "custom:item/loginbonus/empty"
+  "layer0": "loginbonus:item/check"
  }
 }
