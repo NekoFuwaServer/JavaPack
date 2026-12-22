@@ -12,7 +12,10 @@
       {"threshold": 2,"model": {"type": "model", "model": "custom:item/diamond/kotsubu"}},
       {"threshold": 3,"model": {"type": "model", "model": "custom:item/diamond/tyutsubu"}},
       {"threshold": 4,"model": {"type": "model", "model": "custom:item/diamond/ootsubu"}},
-      
+      {"threshold": 5,"model": {"type": "model", "model": "custom:item/diamond/kotsubu_k"}},
+      {"threshold": 6,"model": {"type": "model", "model": "custom:item/diamond/tyutsubu_k"}},
+      {"threshold": 7,"model": {"type": "model", "model": "custom:item/diamond/ootsubu_k"}},
+
       {"threshold": 5680101,"model": {"type": "model", "model": "vegas:vegasgui/chips/chip_1"}},
       {"threshold": 5680102,"model": {"type": "model", "model": "vegas:vegasgui/chips/chip_2"}},
       {"threshold": 5680103,"model": {"type": "model", "model": "vegas:vegasgui/chips/chip_3"}},
