@@ -1,0 +1,13 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "joblevel:font/bar.png",
+   "height": 2,
+   "ascent": -17,
+   "chars": [
+    "\ue100"
+   ]
+  }
+ ]
+}

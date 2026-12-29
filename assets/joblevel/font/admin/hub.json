@@ -1,0 +1,31 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\ue000": -8,
+    "\ue003": -1,
+    "\ue005": -177,
+    "\ue002": -169
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "joblevel:gui/admin_hub_top.png",
+   "height": 125,
+   "ascent": 13,
+   "chars": [
+    "\ue001\ue004"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "joblevel:gui/admin_hub_bottom.png",
+   "height": 97,
+   "ascent": -112,
+   "chars": [
+    "\ue006\ue007"
+   ]
+  }
+ ]
+}

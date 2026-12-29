@@ -1,0 +1,37 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    " ": 4
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "joblevel:font/small_ascii.png",
+   "height": 6,
+   "ascent": -44,
+   "chars": [
+    "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "joblevel:font/small_wide.png",
+   "height": 6,
+   "ascent": -44,
+   "chars": [
+    "\u4e07\uff05"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "joblevel:font/small_dot.png",
+   "height": 6,
+   "ascent": -44,
+   "chars": [
+    "\ue101"
+   ]
+  }
+ ]
+}
