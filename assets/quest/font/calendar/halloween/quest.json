@@ -1,0 +1,32 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "": -8,
+    "": -169,
+    "": -1,
+    "": -177,
+    "": -107
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "quest:gui/calendar/halloween/quest.png",
+   "height": 125,
+   "ascent": 13,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "quest:gui/calendar/halloween/jade_bag.png",
+   "height": 109,
+   "ascent": -112,
+   "chars": [
+    ""
+   ]
+  }
+ ]
+}

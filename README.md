@@ -14,7 +14,8 @@
 | `assets/minecraft` | バニラのアイテムへの CustomModelData の割り当て、フォント、AdvancedEnchantments | Vegas・AdvancedEnchantments |
 | `assets/space` | 文字の位置をずらすフォント | Vegas |
 | `assets/custom` | 自作のテクスチャ | |
-| `assets/loginbonus` | ログインボーナスのチェスト背景・受取済み・空欄アイコン | LoginBonus 2.2.2〜 |
+| `assets/loginbonus` | ログインボーナスのチェスト背景・受取済み・空欄アイコン | LoginBonus 2.2.2〜（四季と行事の画面は 2.7.1〜 `java-pack.seasonal: true`） |
+| `assets/quest` | クエストのチェスト背景 | Quest 2.3.0〜（LoginBonus 2.7.1〜 と一緒に使う） |
 | `assets/clank` | Clank | Clank |
 | `assets/catportal` | スマホのアイテムと、Java版のスマホ画面 | CatPortal 3.7.1〜 `java-gui.pack.server-pack: true` |
 | `assets/game` | 対戦のアイコンと画面。Games の `resource-pack/make_pack.py` で作ったもの | Games 2.1.0〜 `resource-pack.server-pack: true` |

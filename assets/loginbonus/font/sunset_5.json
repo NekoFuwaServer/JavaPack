@@ -1,0 +1,32 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "": -8,
+    "": -169,
+    "": -1,
+    "": -177,
+    "": -140
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "loginbonus:gui/sunset_5.png",
+   "height": 125,
+   "ascent": 13,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "loginbonus:gui/ice_bag.png",
+   "height": 109,
+   "ascent": -112,
+   "chars": [
+    ""
+   ]
+  }
+ ]
+}

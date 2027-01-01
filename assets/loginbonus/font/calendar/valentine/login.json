@@ -1,0 +1,55 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "": -8,
+    "": -169,
+    "": -1,
+    "": -177,
+    "": -140,
+    "": -152,
+    "": -7,
+    "": -134,
+    "": -25,
+    "": -116,
+    "": -43,
+    "": -98,
+    "": -61,
+    "": -80,
+    "": -79,
+    "": -62,
+    "": -97,
+    "": -44,
+    "": -115
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "loginbonus:gui/calendar/valentine/login.png",
+   "height": 125,
+   "ascent": 13,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "loginbonus:gui/calendar/valentine/ice_bag.png",
+   "height": 109,
+   "ascent": -112,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "loginbonus:gui/focus.png",
+   "height": 18,
+   "ascent": -40,
+   "chars": [
+    ""
+   ]
+  }
+ ]
+}
